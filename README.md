@@ -1,16 +1,40 @@
-## Hi there 👋
+# İlker Olçum
 
-<!--
-**IlkerOlcum/IlkerOlcum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CCNA-certified | Network Infrastructure | Network Security | Python & Ansible**
 
-Here are some ideas to get you started:
+Hands-on network engineering and automation portfolio. I build Cisco and FortiGate lab environments, solve simulated enterprise network problems and document the results with configuration and validation evidence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/IlkerOlcum/Enterprise-Network-Infrastructure"><img src="https://raw.githubusercontent.com/IlkerOlcum/Enterprise-Network-Infrastructure/main/assets/cover.jpg" alt="Enterprise network infrastructure" width="100%"></a>
+      <p>Business-focused routing, switching and troubleshooting labs.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/IlkerOlcum/Network-Security"><img src="https://raw.githubusercontent.com/IlkerOlcum/Network-Security/main/assets/cover.jpg" alt="Network security" width="100%"></a>
+      <p>FortiGate, firewall policies, NAT, VPN and monitoring.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/IlkerOlcum/Network-Automation"><img src="https://raw.githubusercontent.com/IlkerOlcum/Network-Automation/main/assets/cover.jpg" alt="Network automation" width="100%"></a>
+      <p>Five hands-on Python and Ansible automation projects.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/IlkerOlcum/Networking"><img src="https://raw.githubusercontent.com/IlkerOlcum/Networking/main/assets/cover.jpg" alt="Networking" width="100%"></a>
+      <p>Cisco routing, switching and network services labs.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/IlkerOlcum/RedTeam"><img src="https://raw.githubusercontent.com/IlkerOlcum/RedTeam/main/assets/cover.jpg" alt="Red Team" width="100%"></a>
+      <p>Hands-on penetration testing and cybersecurity practice.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/IlkerOlcum/Certifications"><img src="https://raw.githubusercontent.com/IlkerOlcum/Certifications/main/assets/cover.jpg" alt="Certifications" width="100%"></a>
+      <p>Cisco CCNA and cybersecurity certifications.</p>
+    </td>
+  </tr>
+</table>
